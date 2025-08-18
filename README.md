@@ -62,6 +62,7 @@ odin-recipes/
 1. Clone or download this repository.  
 2. Open `index.html` in your browser.  
 3. Navigate between recipes using the links.
+4. Go to https://samal-biswajit.github.io/odin-recipes-/index.html
 
 ---
 
